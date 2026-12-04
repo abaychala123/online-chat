@@ -1,0 +1,98 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat - OnlineChat</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="chat-page">
+
+    <header class="navbar">
+        <h2>OnlineChat</h2>
+
+        <div class="user-header">
+            <span id="currentUser">Loading...</span>
+            <button id="logoutButton" class="logout-btn">
+                Logout
+            </button>
+        </div>
+    </header>
+
+    <main class="chat-layout">
+
+        <!-- USER SEARCH -->
+        <aside class="sidebar">
+
+            <h2>Messages</h2>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchUsername"
+                    placeholder="Search username..."
+                >
+
+                <button id="searchButton">Search</button>
+            </div>
+
+            <div id="searchResults"></div>
+
+            <h3>Conversation</h3>
+
+            <div id="selectedUser">
+                Select a user to start chatting.
+            </div>
+
+        </aside>
+
+        <!-- CHAT WINDOW -->
+        <section class="chat-window">
+
+            <div class="chat-header">
+                <h3 id="chatUsername">
+                    No conversation selected
+                </h3>
+
+                <span id="onlineStatus">
+                    Select a user
+                </span>
+            </div>
+
+            <div id="messages" class="messages">
+                <p class="empty-chat">
+                    Choose a user to start your conversation.
+                </p>
+            </div>
+
+            <form id="messageForm" class="message-form">
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Write your message..."
+                    maxlength="5000"
+                    autocomplete="off"
+                    disabled
+                    required
+                >
+
+                <button type="submit" id="sendButton" disabled>
+                    Send
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/chat.js"></script>
+
+</body>
+</html>

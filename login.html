@@ -1,0 +1,59 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - OnlineChat</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>OnlineChat</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="form-container">
+        <h2>Welcome Back</h2>
+
+        <form id="loginForm">
+
+            <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required
+            >
+
+            <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p id="message" class="form-message"></p>
+
+        <p class="form-link">
+            Don't have an account?
+            <a href="register.html">Create Account</a>
+        </p>
+    </main>
+
+    <footer>
+        <p>© 2026 Online Chat System</p>
+    </footer>
+
+    <script type="module" src="js/auth.js"></script>
+
+</body>
+</html>
